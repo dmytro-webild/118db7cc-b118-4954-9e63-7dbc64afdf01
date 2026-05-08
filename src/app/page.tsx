@@ -141,7 +141,7 @@ export default function LandingPage() {
         {
           title: "Gel Manicures",
           description: "Long-lasting, vibrant gel finishes for a perfect look.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=eolpq3",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=eolpq3&_wi=1",
           imageAlt: "Gel Manicure",
         },
         {
@@ -216,7 +216,7 @@ export default function LandingPage() {
             text: "Book Now",
             href: "#contact",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=eolpq3",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=eolpq3&_wi=2",
           imageAlt: "elegant nail salon manicure table",
         },
       ]}
